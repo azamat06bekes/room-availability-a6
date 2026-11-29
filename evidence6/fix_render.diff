@@ -1,0 +1,13 @@
+--- evidence6/render_v1.js	2026-11-28 18:13:51.335233411 +0000
++++ src/render.js	2026-11-28 18:14:00.280832771 +0000
+@@ -1,4 +1,8 @@
+-// Output layer (v1)
++// Output layer (v2: F3 fix - every dynamic value is HTML-escaped)
++export function escapeHtml(v) {
++  return String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
++}
+ export function toHtml(result) {
+-  return '<b class="' + result.status + '">' + result.status.toUpperCase() + '</b> ' + result.message;
++  const cls = ['available', 'unavailable', 'invalid', 'error'].includes(result.status) ? result.status : 'error';
++  return '<b class="' + cls + '">' + escapeHtml(cls.toUpperCase()) + '</b> ' + escapeHtml(result.message);
+ }

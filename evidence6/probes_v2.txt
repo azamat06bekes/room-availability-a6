@@ -1,0 +1,7 @@
+R201 1e2 160 => {"status":"invalid","message":"Time must be a whole number of minutes."}
+R201 0x10 60 => {"status":"invalid","message":"Time must be a whole number of minutes."}
+R201 +5 60 => {"status":"invalid","message":"Time must be a whole number of minutes."}
+R201 10.0 60 => {"status":"invalid","message":"Time must be a whole number of minutes."}
+constructor 600 660 => {"status":"error","message":"Unknown room: constructor"}
+__proto__ 600 660 => {"status":"error","message":"Unknown room: __proto__"}
+<b class="error">ERROR</b> Unknown room: &lt;img src=x onerror=alert(1)&gt;

@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Room Availability Check</title>
+<style>body{font-family:sans-serif;max-width:420px;margin:2rem auto}label{display:block;margin:.6rem 0}
+.available{color:green}.unavailable{color:#b00}.invalid,.error{color:#a60}</style></head><body>
+<h1>Room Availability Check</h1>
+<label>Room <select id="room"></select></label>
+<label>Start (minutes after midnight) <input id="start" inputmode="numeric"></label>
+<label>End (minutes after midnight) <input id="end" inputmode="numeric"></label>
+<button id="go">Check</button><p id="out" aria-live="polite"></p>
+<script type="module" src="src/main.js"></script></body></html>

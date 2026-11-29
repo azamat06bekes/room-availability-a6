@@ -1,0 +1,15 @@
+[
+ {"id":"T01","kind":"normal","room":"R201","start":"600","end":"660","status":"available","note":"free room, 60 min"},
+ {"id":"T02","kind":"boundary","room":"R101","start":"660","end":"720","status":"available","note":"touches two bookings, no overlap"},
+ {"id":"T03","kind":"boundary","room":"R201","start":"600","end":"720","status":"available","note":"exactly 120 min"},
+ {"id":"T04","kind":"boundary","room":"R201","start":"600","end":"721","status":"invalid","note":"121 min"},
+ {"id":"T05","kind":"normal","room":"R101","start":"630","end":"690","status":"unavailable","note":"overlaps booking 600-660"},
+ {"id":"T06","kind":"normal","room":"R102","start":"600","end":"660","status":"unavailable","note":"blocked room"},
+ {"id":"T07","kind":"invalid","room":"R201","start":"700","end":"700","status":"invalid","note":"start = end"},
+ {"id":"T08","kind":"invalid","room":"R201","start":"10.5","end":"60","status":"invalid","note":"decimal"},
+ {"id":"T09","kind":"invalid","room":"R201","start":"1e2","end":"160","status":"invalid","note":"exponent notation"},
+ {"id":"T10","kind":"invalid","room":"R201","start":"","end":"60","status":"invalid","note":"empty start"},
+ {"id":"T11","kind":"boundary","room":"R201","start":"1380","end":"1441","status":"invalid","note":"end > 1440"},
+ {"id":"T12","kind":"error","room":"R999","start":"600","end":"660","status":"error","note":"unknown room"},
+ {"id":"T13","kind":"error","room":"constructor","start":"600","end":"660","status":"error","note":"object-prototype key as room id"}
+]

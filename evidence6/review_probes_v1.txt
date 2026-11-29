@@ -1,0 +1,19 @@
+## Probes on v1 (real output)
+F1 start=1e2 => {"status":"available","message":"Room is available."}
+F1 start=0x10 => {"status":"available","message":"Room is available."}
+F1 start=+5 => {"status":"available","message":"Room is available."}
+F2 room=constructor => THROWS TypeError: Cannot read properties of undefined (reading 'find')
+F2 room=__proto__ => THROWS TypeError: Cannot read properties of undefined (reading 'find')
+F4 whitespace-only => {"status":"invalid","message":"Start and end are required."}
+F5 10.0 => {"status":"available","message":"Room is available."}
+F6 touching 600-660 vs 660-720 => {"status":"available","message":"Room is available."}
+F6 touching before 540-600 => {"status":"available","message":"Room is available."}
+F7 data mutated after 3 checks? => "unchanged"
+## F3 XSS string level
+<b class="error">ERROR</b> Unknown room: <img src=x onerror=alert(1)>
+## F8 SAST grep: secrets / eval / dynamic code / network
+no matches
+## F8b innerHTML usage
+src/main.js:7:  document.getElementById('out').innerHTML = toHtml(r);
+## SCA: dependencies
+dependencies: {} devDependencies: {}
